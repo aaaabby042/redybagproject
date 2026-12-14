@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Is in My Bag?</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <span>A DAY IN MY BAG</span>
+        <span>11 OBJECTS / ONE DAY</span>
+    </header>
+
+    <main>
+
+        <section class="stage" id="stage">
+
+            <button class="bag" id="bag" aria-label="Open my bag">
+                <img src="goyardtotebag.PNG" alt="My Goyard Bag">
+                <span>CLICK TO OPEN</span>
+            </button>
+
+            <div class="objects" id="objects"></div>
+
+            <div class="caption">
+                <h1>What is<br>in my bag?</h1>
+                <p>A PERSONAL ARCHIVE OF EVERYDAY OBJECTS</p>
+            </div>
+
+        </section>
+
+        <section class="information" aria-live="polite">
+
+            <div class="object-number" id="object-number">
+                00 / 11
+            </div>
+
+            <div class="object-details">
+                <h2 id="object-name">A day in my bag.</h2>
+
+                <div id="object-description">
+                    Open the bag to discover what's inside.
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="bottom-bar">
+
+        <span>ABBY HE — PERSONAL ARCHIVE</span>
+
+        <span id="instruction">
+            CLICK THE BAG TO BEGIN
+        </span>
+
+        <button id="close-bag" disabled>
+            CLOSE BAG ↗
+        </button>
+
+    </footer>
+
+</body>
+</html>
